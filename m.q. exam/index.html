@@ -1,0 +1,519 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rental X - Premium Cabin Booking</title>
+    <!-- Font Awesome for icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header / Navbar -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <a href="#" class="logo">
+                    <i class="fas fa-campground"></i> Rental X
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="#home" class="active">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#rooms">Cabins</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#resources">Resources</a></li>
+                </ul>
+                
+                <div class="nav-right">
+                    <div class="cart-icon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">2</span>
+                    </div>
+                    <a href="#booking" class="btn btn-primary">Book Now</a>
+                    <div class="menu-toggle">
+                        <i class="fas fa-bars"></i>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="hero-content">
+                <h1 class="hero-title">Rooms with WiFi & Nature Views</h1>
+                <p class="hero-subtitle">Experience the perfect blend of rustic charm and modern comfort in our carefully selected cabins. Each property comes with reliable high-speed WiFi, so you can stay connected while enjoying nature's tranquility. Perfect for remote work, streaming entertainment, or sharing your getaway moments.</p>
+                <div class="hero-stats">
+                    <div class="stat">
+                        <h3>150+</h3>
+                        <p>Cabins Available</p>
+                    </div>
+                    <div class="stat">
+                        <h3>24/7</h3>
+                        <p>Customer Support</p>
+                    </div>
+                    <div class="stat">
+                        <h3>4.9</h3>
+                        <p>Guest Rating</p>
+                    </div>
+                </div>
+                <a href="#rooms" class="btn btn-primary btn-large">Explore All Cabins</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Why Choose Rental X</h2>
+                <p class="section-subtitle">We offer more than just cabins - we provide unforgettable experiences</p>
+            </div>
+            
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1584132915807-fd1f5fbc078f?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="About Rental X - Cozy cabin interior">
+                </div>
+                <div class="about-text">
+                    <h3>Premium Cabin Experiences Since 2012</h3>
+                    <p>At Rental X, we've been connecting travelers with extraordinary cabin experiences for over a decade. Our carefully curated collection features properties that blend rustic charm with modern amenities.</p>
+                    
+                    <div class="features-grid">
+                        <div class="feature">
+                            <i class="fas fa-wifi"></i>
+                            <h4>High-Speed WiFi</h4>
+                            <p>Stay connected with reliable internet in all our cabins</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-shield-alt"></i>
+                            <h4>Secure Booking</h4>
+                            <p>Your privacy and security are our top priorities</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-concierge-bell"></i>
+                            <h4>Premium Amenities</h4>
+                            <p>All cabins include modern kitchens and luxury bathrooms</p>
+                        </div>
+                        <div class="feature">
+                            <i class="fas fa-tree"></i>
+                            <h4>Eco-Friendly</h4>
+                            <p>We support sustainable tourism and eco-friendly practices</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rooms Section -->
+    <section class="rooms" id="rooms">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Cabins</h2>
+                <p class="section-subtitle">Choose from our selection of beautifully designed cabins, each offering unique amenities and breathtaking views.</p>
+            </div>
+            
+            <div class="room-cards">
+                <!-- Card 1: Mountain Cabin -->
+                <div class="room-card">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Duplex Rustic Cabin">
+                        <span class="room-badge">Mountain View</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Mountain Peak Cabin</h3>
+                        <p class="room-description">Spectacular mountain views from this luxurious 3-bedroom cabin with hot tub, gourmet kitchen, and floor-to-ceiling windows.</p>
+                        
+                        <div class="room-features">
+                            <span><i class="fas fa-user-friends"></i> 6 Guests</span>
+                            <span><i class="fas fa-bed"></i> 3 Bedrooms</span>
+                            <span><i class="fas fa-bath"></i> 2 Bathrooms</span>
+                            <span><i class="fas fa-wifi"></i> High-Speed WiFi</span>
+                        </div>
+                        
+                        <div class="room-price">
+                            <div class="price">
+                                <h4>$299<span>/night</span></h4>
+                                <p class="price-note">Includes taxes & fees</p>
+                            </div>
+                            <button class="btn btn-primary btn-small book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 2: Lakefront Cabin -->
+                <div class="room-card">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Lakefront Cabin">
+                        <span class="room-badge">Lakefront</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Crystal Lake Retreat</h3>
+                        <p class="room-description">Direct lake access with private dock, fishing equipment, and panoramic water views from this beautifully designed cabin.</p>
+                        
+                        <div class="room-features">
+                            <span><i class="fas fa-user-friends"></i> 8 Guests</span>
+                            <span><i class="fas fa-bed"></i> 4 Bedrooms</span>
+                            <span><i class="fas fa-bath"></i> 3 Bathrooms</span>
+                            <span><i class="fas fa-swimming-pool"></i> Private Dock</span>
+                        </div>
+                        
+                        <div class="room-price">
+                            <div class="price">
+                                <h4>$349<span>/night</span></h4>
+                                <p class="price-note">Includes taxes & fees</p>
+                            </div>
+                            <button class="btn btn-primary btn-small book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 3: Forest Cabin -->
+                <div class="room-card">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Forest Cabin">
+                        <span class="room-badge">Forest Hideaway</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Whispering Pines Cabin</h3>
+                        <p class="room-description">Nestled in a private forest with hiking trails, fire pit, and complete seclusion. Perfect for nature lovers and digital detox.</p>
+                        
+                        <div class="room-features">
+                            <span><i class="fas fa-user-friends"></i> 4 Guests</span>
+                            <span><i class="fas fa-bed"></i> 2 Bedrooms</span>
+                            <span><i class="fas fa-bath"></i> 1 Bathroom</span>
+                            <span><i class="fas fa-paw"></i> Pet Friendly</span>
+                        </div>
+                        
+                        <div class="room-price">
+                            <div class="price">
+                                <h4>$189<span>/night</span></h4>
+                                <p class="price-note">Includes taxes & fees</p>
+                            </div>
+                            <button class="btn btn-primary btn-small book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 4: Luxury Cabin -->
+                <div class="room-card">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Luxury Cabin">
+                        <span class="room-badge">Luxury</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Modern A-Frame Retreat</h3>
+                        <p class="room-description">Architecturally stunning A-frame cabin with smart home features, infinity pool, and minimalist interior design.</p>
+                        
+                        <div class="room-features">
+                            <span><i class="fas fa-user-friends"></i> 4 Guests</span>
+                            <span><i class="fas fa-bed"></i> 2 Bedrooms</span>
+                            <span><i class="fas fa-bath"></i> 2 Bathrooms</span>
+                            <span><i class="fas fa-infinity"></i> Infinity Pool</span>
+                        </div>
+                        
+                        <div class="room-price">
+                            <div class="price">
+                                <h4>$399<span>/night</span></h4>
+                                <p class="price-note">Includes taxes & fees</p>
+                            </div>
+                            <button class="btn btn-primary btn-small book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 5: Rustic Cabin -->
+                <div class="room-card">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Rustic Cabin">
+                        <span class="room-badge">Rustic Charm</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Heritage Log Cabin</h3>
+                        <p class="room-description">Authentic log cabin with handcrafted details, stone fireplace, and vintage charm combined with modern amenities.</p>
+                        
+                        <div class="room-features">
+                            <span><i class="fas fa-user-friends"></i> 5 Guests</span>
+                            <span><i class="fas fa-bed"></i> 2 Bedrooms</span>
+                            <span><i class="fas fa-bath"></i> 1 Bathroom</span>
+                            <span><i class="fas fa-fire"></i> Fireplace</span>
+                        </div>
+                        
+                        <div class="room-price">
+                            <div class="price">
+                                <h4>$229<span>/night</span></h4>
+                                <p class="price-note">Includes taxes & fees</p>
+                            </div>
+                            <button class="btn btn-primary btn-small book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Card 6: Romantic Cabin -->
+                <div class="room-card">
+                    <div class="room-img">
+                        <img src="https://images.unsplash.com/photo-1591825729269-4b2c4c4d1d3a?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Romantic Cabin">
+                        <span class="room-badge">Romantic Getaway</span>
+                    </div>
+                    <div class="room-content">
+                        <h3>Cozy Love Nest</h3>
+                        <p class="room-description">Intimate cabin perfect for couples, featuring a hot tub under the stars, cozy fireplace, and romantic decor.</p>
+                        
+                        <div class="room-features">
+                            <span><i class="fas fa-user-friends"></i> 2 Guests</span>
+                            <span><i class="fas fa-bed"></i> 1 Bedroom</span>
+                            <span><i class="fas fa-bath"></i> 1 Bathroom</span>
+                            <span><i class="fas fa-heart"></i> Romantic</span>
+                        </div>
+                        
+                        <div class="room-price">
+                            <div class="price">
+                                <h4>$179<span>/night</span></h4>
+                                <p class="price-note">Includes taxes & fees</p>
+                            </div>
+                            <button class="btn btn-primary btn-small book-btn">Book Now</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="view-all">
+                <a href="#" class="btn btn-secondary">View All 150+ Cabins</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="blog" id="blog">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Latest from Our Blog</h2>
+                <p class="section-subtitle">Tips, guides, and cabin lifestyle inspiration</p>
+            </div>
+            
+            <div class="blog-cards">
+                <article class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1518780664697-55e3ad937233?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Cabin Workation Tips">
+                        <div class="blog-date">May 15, 2023</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>The Ultimate Guide to Cabin Workations</h3>
+                        <p>Learn how to maximize productivity while enjoying nature in your cabin retreat. Tips for setting up your workspace and balancing work with relaxation.</p>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1516496636080-14fb876e029d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Best Cabins for Families">
+                        <div class="blog-date">April 28, 2023</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Top 10 Family-Friendly Cabins with Activities</h3>
+                        <p>Discover cabins that offer the perfect blend of comfort and entertainment for families with children of all ages.</p>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+                
+                <article class="blog-card">
+                    <div class="blog-img">
+                        <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1200&q=80" alt="Seasonal Cabin Decor">
+                        <div class="blog-date">April 10, 2023</div>
+                    </div>
+                    <div class="blog-content">
+                        <h3>Seasonal Cabin Decor: Spring Edition</h3>
+                        <p>Transform your cabin with spring-themed decor ideas that bring the beauty of the season indoors while maintaining that cozy cabin feel.</p>
+                        <a href="#" class="blog-link">Read More <i class="fas fa-arrow-right"></i></a>
+                    </div>
+                </article>
+            </div>
+            
+            <div class="view-all">
+                <a href="#" class="btn btn-secondary">View All Blog Posts</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="newsletter-section">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>Get Cabin Deals & Inspiration</h2>
+                <p>Subscribe to our newsletter for exclusive offers, new cabin listings, and travel tips.</p>
+                <form class="newsletter-form" id="newsletterForm">
+                    <div class="form-group">
+                        <input type="email" placeholder="Your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </div>
+                    <p class="form-note">By subscribing, you agree to our Privacy Policy. Unsubscribe at any time.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer Section -->
+    <footer id="resources">
+        <div class="container">
+            <div class="footer-content">
+                <!-- Logo and About -->
+                <div class="footer-about">
+                    <div class="footer-logo">
+                        <i class="fas fa-campground"></i> Rental X
+                    </div>
+                    <p>Rental X connects travelers with unique cabin experiences across the country. We believe in creating memorable stays that combine comfort, nature, and modern amenities.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-pinterest"></i></a>
+                    </div>
+                </div>
+                
+                <!-- Navigation Links -->
+                <div class="footer-links">
+                    <h3>Pages</h3>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#rooms">Our Cabins</a></li>
+                        <li><a href="#blog">Blog</a></li>
+                        <li><a href="#resources">Resources</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Utility Pages -->
+                <div class="footer-links">
+                    <h3>Utility Pages</h3>
+                    <ul>
+                        <li><a href="#">Style Guide</a></li>
+                        <li><a href="#">Changelog</a></li>
+                        <li><a href="#">Licenses</a></li>
+                        <li><a href="#">404 Page</a></li>
+                        <li><a href="#">Password Protected</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Instagram and Newsletter -->
+                <div class="footer-newsletter">
+                    <div class="instagram">
+                        <h3>Instagram</h3>
+                        <div class="instagram-grid">
+                            <div class="insta-item">
+                                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Cabin Life">
+                            </div>
+                            <div class="insta-item">
+                                <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Cabin Interior">
+                            </div>
+                            <div class="insta-item">
+                                <img src="https://images.unsplash.com/photo-1571896349842-33c89424de2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Mountain Cabin">
+                            </div>
+                            <div class="insta-item">
+                                <img src="https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Lake Cabin">
+                            </div>
+                            <div class="insta-item">
+                                <img src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Cabin Fireplace">
+                            </div>
+                            <div class="insta-item">
+                                <img src="https://images.unsplash.com/photo-1584132967334-10e028bd69f7?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" alt="Cabin View">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="newsletter">
+                        <h3>Newsletter</h3>
+                        <p>Subscribe to get special offers, free giveaways, and cabin deals.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your email address" required>
+                            <button type="submit" class="btn btn-primary">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2023 Rental X - Cabin Booking. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Booking Modal -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <h2>Book Your Cabin</h2>
+            <form id="bookingForm">
+                <div class="form-group">
+                    <label for="cabinName">Selected Cabin</label>
+                    <input type="text" id="cabinName" readonly>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="checkin">Check-in Date</label>
+                        <input type="date" id="checkin" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="checkout">Check-out Date</label>
+                        <input type="date" id="checkout" required>
+                    </div>
+                </div>
+                
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="guests">Number of Guests</label>
+                        <select id="guests" required>
+                            <option value="1">1 Guest</option>
+                            <option value="2" selected>2 Guests</option>
+                            <option value="3">3 Guests</option>
+                            <option value="4">4 Guests</option>
+                            <option value="5+">5+ Guests</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="nights">Number of Nights</label>
+                        <select id="nights" required>
+                            <option value="1">1 Night</option>
+                            <option value="2" selected>2 Nights</option>
+                            <option value="3">3 Nights</option>
+                            <option value="4">4 Nights</option>
+                            <option value="5+">5+ Nights</option>
+                        </select>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="name">Full Name</label>
+                    <input type="text" id="name" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="phone">Phone Number</label>
+                    <input type="tel" id="phone" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="specialRequests">Special Requests (Optional)</label>
+                    <textarea id="specialRequests" rows="3"></textarea>
+                </div>
+                
+                <button type="submit" class="btn btn-primary btn-full">Complete Booking</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
